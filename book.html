@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="only light">
+  <title>Book a court | AU Sports Complex</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500&amp;display=swap">
+  <link rel="stylesheet" href="style.css">
+  <script>document.documentElement.classList.add("js")</script>
+</head>
+<body>
+
+  <nav>
+    <a href="index.html"><b>AU Sports Complex</b></a>
+    <div>
+      <a href="index.html#games">Games</a>
+      <a href="index.html#booking">How to book</a>
+      <a href="index.html#facilities">Facilities</a>
+      <a href="rules.html">Rules</a>
+      <a class="phone" href="book.html">Book now</a>
+    </div>
+    <a class="btn" href="book.html">Book now</a>
+    <button id="menu">Menu</button>
+  </nav>
+
+  <section class="hero small">
+    <img src="assets/hero.jpg" alt="Basketball on a blue court">
+    <h1><span><i>Book your court</i></span></h1>
+    <p>Fill in the form, then send the ready message on WhatsApp to confirm your timing.</p>
+  </section>
+
+  <section class="split booking">
+    <form class="reveal">
+      <label>Full name <input name="name" autocomplete="name" required></label>
+      <label>Student ID <input name="studentId" required></label>
+      <label>Game
+        <select name="game">
+          <option>Futsal</option>
+          <option>Basketball</option>
+          <option>Volleyball</option>
+          <option>Badminton</option>
+          <option>Table Tennis</option>
+          <option>Cardio Equipment</option>
+        </select>
+      </label>
+      <label>Number of players <input name="players" type="number" min="1" required></label>
+      <label>Date <input name="date" type="date" required></label>
+      <label>Start time <input name="time" type="time" required></label>
+      <label class="check wide"><input type="checkbox" required>
+        <span>I have read the <a href="rules.html" style="text-decoration:underline">rules</a> and will bring my university card.</span></label>
+      <button class="btn lime wide">Ask for booking</button>
+    </form>
+
+    <div class="card navy reveal" style="justify-content:flex-start;gap:0">
+      <h3>Your WhatsApp message</h3>
+      <p id="preview"></p>
+      <p style="margin-top:20px">Your booking is final only after the complex replies and confirms the slot.</p>
+    </div>
+  </section>
+
+  <footer>
+    <div class="row">
+      <span>Air University Sports Complex</span>
+      <span>WhatsApp: <a href="https://wa.me/923455900407">+92 345 5900407</a></span>
+      <a href="https://zainhamza.com" target="_blank">Thank You Zain</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
